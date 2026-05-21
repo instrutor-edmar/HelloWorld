@@ -1,4 +1,4 @@
-package br.isbet.org.helloworld.controller;
+package br.org.isbet.helloworld.controller;
 
 import org.springframework.stereotype.Controller;
 import org.springframework.web.bind.annotation.RequestMapping;

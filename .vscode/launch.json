@@ -2,6 +2,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "HelloworldApplication",
+            "request": "launch",
+            "mainClass": "br.org.isbet.helloworld.HelloworldApplication",
+            "projectName": "helloworld"
+        },
+        {
+            "type": "java",
             "name": "Spring Boot-HelloworldApplication<helloworld>",
             "request": "launch",
             "cwd": "${workspaceFolder}",
